@@ -1,0 +1,69 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="aeroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062846" />
+      <stop offset="40%" stop-color="#0D6E8A" />
+      <stop offset="78%" stop-color="#19A99D" />
+      <stop offset="100%" stop-color="#6BD490" />
+    </linearGradient>
+
+    
+    <linearGradient id="glassShine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0" />
+    </linearGradient>
+
+    
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A8FFF0" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#A8FFF0" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="892" height="212" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect x="4" y="4" width="892" height="212" rx="18" fill="url(#aeroBg)" />
+
+    
+    <path d="M-40 165 C 180 95, 360 220, 620 130 C 750 85, 840 110, 940 90 L 940 230 L -40 230 Z" fill="#FFFFFF" fill-opacity="0.08" />
+    <path d="M-20 190 C 220 135, 440 215, 700 155 C 800 132, 860 145, 930 135 L 930 230 L -20 230 Z" fill="#7CFFE0" fill-opacity="0.12" />
+
+    
+    <circle cx="760" cy="65" r="95" fill="url(#orbGlow)" />
+    <circle cx="815" cy="145" r="55" fill="url(#orbGlow)" />
+    <circle cx="715" cy="125" r="22" fill="#FFFFFF" fill-opacity="0.18" />
+    <circle cx="790" cy="52" r="12" fill="#FFFFFF" fill-opacity="0.28" />
+
+    
+    <path d="M4 4 H896 V95 C 650 125, 260 65, 4 115 Z" fill="url(#glassShine)" />
+
+    
+    <rect x="34" y="32" width="590" height="156" rx="14" fill="#041C32" fill-opacity="0.34" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.2" />
+
+    
+    <text x="58" y="80" fill="#FFFFFF" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="30" font-weight="700" letter-spacing="0.4">
+      Franco Gálvez Cornejo
+    </text>
+    <text x="58" y="112" fill="#C4FFF4" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="16" font-weight="600">
+      Ingeniería en Informática · Desarrollo Full-Stack, Cloud &amp; CI/CD
+    </text>
+    <text x="58" y="144" fill="#E6F7FF" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="13.5" opacity="0.92">
+      Next.js · TypeScript · Python · FastAPI · PostgreSQL · GitHub Actions
+    </text>
+
+    
+    <rect x="58" y="160" width="10" height="10" rx="5" fill="#4ADE80" />
+    <text x="75" y="169" fill="#D9FFF0" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="12.5">
+      Santiago, Chile · Disponible para oportunidades Junior / Full-Stack / Cloud
+    </text>
+  </g>
+
+  
+  <rect x="4" y="4" width="892" height="212" rx="18" stroke="#8CE8FF" stroke-opacity="0.65" stroke-width="1.5" />
+</svg>
