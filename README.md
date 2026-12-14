@@ -61,10 +61,10 @@ Startup tecnológica chilena dedicada a la digitalización de servicios funerari
 
 | Proyecto | Descripción | Tecnologías | Enlaces |
 | :--- | :--- | :--- | :--- |
-| 🌐 **Portafolio Web** | Sitio web personal y CV digital orientado a presentación profesional y visualización de proyectos. | HTML, CSS, JavaScript | [Repositorio](https://github.com/fgalvezc-prog/fgalvezc-prog.github.io) · [Demo](https://fgalvezc-prog.github.io) |
-| 📊 **TechTrends Dashboard** | Dashboard interactivo para visualizar tendencias y métricas tecnológicas. | JavaScript | [Repositorio](https://github.com/fgalvezc-prog/techtrends-dashboard) |
-| 🏙️ **Predicción de Departamentos** | Modelo de estimación y análisis de precios de departamentos a partir de variables inmobiliarias. | Python | [Repositorio](https://github.com/fgalvezc-prog/prediccion-departamentos) |
-| ⚽ **Goles UCH** | Análisis estadístico en Python sobre goles de Universidad de Chile para identificar patrones de rendimiento. | Python | [Repositorio](https://github.com/fgalvezc-prog/golesuch) |
+| 🌐 **Portafolio Web** | Sitio web personal y CV digital con identidad visual Frutiger Aero, enfocado en presentación profesional y acceso directo a proyectos. | HTML, CSS, JavaScript | [Repositorio](https://github.com/fgalvezc-prog/fgalvezc-prog.github.io) · [Demo](https://fgalvezc-prog.github.io) |
+| 🧪 **SSP-UXLab** | Plataforma web desarrollada en equipo para digitalizar la guía metodológica de UXLab, con autenticación JWT y políticas Row Level Security (RLS). | Next.js, React, FastAPI, Supabase | [Repositorio](https://github.com/Damian200520/ssp-uxlab) |
+| 📊 **TechTrends Dashboard** | Dashboard interactivo en JavaScript para visualizar tendencias y métricas tecnológicas. | JavaScript | [Repositorio](https://github.com/fgalvezc-prog/techtrends-dashboard) |
+| 🏙️ **Predicción de Departamentos** | Modelo en Python para estimación y análisis de precios de departamentos a partir de variables inmobiliarias. | Python | [Repositorio](https://github.com/fgalvezc-prog/prediccion-departamentos) |
 
 ---
 
