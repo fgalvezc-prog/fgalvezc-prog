@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/[tu-usuario-linkedin]">
     <img src="https://img.shields.io/badge/LinkedIn-0369A1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:[tu-correo@ejemplo.cl]">
+  <a href="mailto:fgalvezc@utem.cl">
     <img src="https://img.shields.io/badge/Email-19A99D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Santiago,_Chile-062846?style=for-the-badge" alt="Santiago, Chile" />
