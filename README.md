@@ -8,7 +8,7 @@
   <a href="https://fgalvezc-prog.github.io">
     <img src="https://img.shields.io/badge/Portafolio_Web-0D6E8A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
   </a>
-  <a href="https://www.linkedin.com/in/[tu-usuario-linkedin]">
+  <a href="https://www.linkedin.com/in/franco-gálvez-cornejo-460bb5387">
     <img src="https://img.shields.io/badge/LinkedIn-0369A1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:fgalvezc@utem.cl">
